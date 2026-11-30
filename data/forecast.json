@@ -1,12 +1,12 @@
 {
- "issue_date": "2026-11-29",
- "issued_ist": "2026-11-29 07:45",
+ "issue_date": "2026-11-30",
+ "issued_ist": "2026-11-30 07:45",
  "cams": "CAMS 12 UTC run of D-1",
- "weather_run_utc": "2026-11-28 12:00:00",
+ "weather_run_utc": "2026-11-29 12:00:00",
  "lead_dates": [
-  "2026-11-29",
   "2026-11-30",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-02"
  ],
  "maps": [
   "maps/map_D.png",
@@ -19,16 +19,16 @@
    "lat": 18.640051,
    "lon": 73.848956,
    "forecast": [
-    85.3,
-    84.8,
-    79.3
+    90.9,
+    88.0,
+    83.6
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 79.5,
+   "persistence": 89.4,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -36,16 +36,16 @@
    "lat": 18.60577,
    "lon": 73.749976,
    "forecast": [
-    87.9,
-    95.4,
-    93.4
+    89.3,
+    91.2,
+    93.1
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 80.3,
+   "persistence": 84.4,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -53,16 +53,16 @@
    "lat": 18.459883,
    "lon": 73.852193,
    "forecast": [
-    67.8,
-    68.6,
-    67.4
+    72.0,
+    71.1,
+    71.9
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 62.2,
+   "persistence": 68.0,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -70,77 +70,26 @@
    "lat": 18.63673,
    "lon": 73.82487,
    "forecast": [
-    54.7,
-    56.8,
-    56.6
+    71.8,
+    75.4,
+    72.3
    ],
    "method": [
-    "F3s (D-1 filled from D-2)",
-    "F3s (D-1 filled from D-2)",
-    "F3s (D-1 filled from D-2)"
+    "persistence (no D-2)",
+    "F3s",
+    "F3s"
    ],
-   "persistence": null,
-   "yesterday_source": "missing"
+   "persistence": 71.8,
+   "yesterday_source": "live feed (QC: accepted)"
   },
   {
    "name": "Hadapsar",
    "lat": 18.501793,
    "lon": 73.927532,
    "forecast": [
-    72.3,
-    74.2,
-    74.1
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 65.7,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Katraj Dairy",
-   "lat": 18.45445,
-   "lon": 73.854155,
-   "forecast": [
-    47.5,
-    48.5,
-    51.4
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 44.6,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Mhada Colony",
-   "lat": 18.57304,
-   "lon": 73.927715,
-   "forecast": [
-    64.2,
-    67.3,
-    66.1
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 58.2,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Panchawati Pashan",
-   "lat": 18.536457,
-   "lon": 73.805454,
-   "forecast": [
     62.1,
-    63.0,
-    60.4
+    65.3,
+    66.3
    ],
    "method": [
     "F3s",
@@ -151,37 +100,88 @@
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
-   "name": "Park Street Wakad",
-   "lat": 18.59051,
-   "lon": 73.77946,
+   "name": "Katraj Dairy",
+   "lat": 18.45445,
+   "lon": 73.854155,
    "forecast": [
-    35.2,
-    39.0,
-    41.3
+    40.0,
+    41.4,
+    44.7
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 28.8,
-   "yesterday_source": "live feed (QC: kept_check_T4_only)"
+   "persistence": 36.9,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Mhada Colony",
+   "lat": 18.57304,
+   "lon": 73.927715,
+   "forecast": [
+    85.0,
+    84.8,
+    84.4
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 81.8,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Panchawati Pashan",
+   "lat": 18.536457,
+   "lon": 73.805454,
+   "forecast": [
+    79.3,
+    76.5,
+    74.4
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 78.0,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Park Street Wakad",
+   "lat": 18.59051,
+   "lon": 73.77946,
+   "forecast": [
+    45.8,
+    50.1,
+    52.2
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 41.1,
+   "yesterday_source": "live feed (QC: accepted)"
   },
   {
    "name": "Revenue Colony-Shivajinagar",
    "lat": 18.530085,
    "lon": 73.849598,
    "forecast": [
-    75.2,
-    79.9,
-    79.4
+    94.9,
+    96.6,
+    98.6
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 67.4,
+   "persistence": 91.0,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -189,43 +189,9 @@
    "lat": 18.547056,
    "lon": 73.826908,
    "forecast": [
-    47.1,
-    47.9,
-    46.9
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 41.7,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Savta Mali Nagar",
-   "lat": 18.614767,
-   "lon": 73.799516,
-   "forecast": [
-    74.8,
-    78.3,
-    75.8
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 67.2,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Thergaon",
-   "lat": 18.616318,
-   "lon": 73.765797,
-   "forecast": [
-    61.4,
-    66.9,
-    67.2
+    57.6,
+    57.1,
+    56.1
    ],
    "method": [
     "F3s",
@@ -236,20 +202,54 @@
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
+   "name": "Savta Mali Nagar",
+   "lat": 18.614767,
+   "lon": 73.799516,
+   "forecast": [
+    83.6,
+    84.3,
+    82.1
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 79.5,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Thergaon",
+   "lat": 18.616318,
+   "lon": 73.765797,
+   "forecast": [
+    64.7,
+    66.9,
+    69.3
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 59.4,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
    "name": "Transport Nagar-Nigdi",
    "lat": 18.664282,
    "lon": 73.763966,
    "forecast": [
-    55.3,
-    63.1,
-    59.5
+    69.3,
+    66.5,
+    65.4
    ],
    "method": [
-    "persistence (no D-2)",
+    "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 55.3,
+   "persistence": 66.6,
    "yesterday_source": "live feed (QC: accepted)"
   }
  ],
