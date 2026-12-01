@@ -1,13 +1,13 @@
 {
  "pollutant": "PM10",
- "issue_date": "2026-11-30",
- "issued_ist": "2026-11-30 07:46",
+ "issue_date": "2026-12-01",
+ "issued_ist": "2026-12-01 07:46",
  "cams": "",
  "weather_run_utc": "",
  "lead_dates": [
-  "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "maps": [
   "maps/pm10_map_D.png",
@@ -20,16 +20,16 @@
    "lat": 18.640051,
    "lon": 73.848956,
    "forecast": [
-    189.6,
-    176.0,
-    172.5
+    238.8,
+    213.0,
+    217.6
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 204.8,
+   "persistence": 265.0,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -37,16 +37,16 @@
    "lat": 18.60577,
    "lon": 73.749976,
    "forecast": [
-    235.8,
-    226.3,
-    224.2
+    270.7,
+    255.8,
+    259.3
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 250.0,
+   "persistence": 285.0,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -54,16 +54,16 @@
    "lat": 18.459883,
    "lon": 73.852193,
    "forecast": [
-    151.6,
-    152.8,
-    147.6
+    169.2,
+    159.5,
+    160.3
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 152.2,
+   "persistence": 173.2,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -71,16 +71,16 @@
    "lat": 18.63673,
    "lon": 73.82487,
    "forecast": [
-    167.2,
-    159.1,
-    154.7
+    210.0,
+    189.9,
+    194.3
    ],
    "method": [
-    "persistence (no D-2)",
+    "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 167.2,
+   "persistence": 228.9,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -88,16 +88,16 @@
    "lat": 18.501793,
    "lon": 73.927532,
    "forecast": [
-    167.7,
-    167.5,
-    168.2
+    166.6,
+    160.8,
+    169.3
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 167.2,
+   "persistence": 164.2,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -105,16 +105,16 @@
    "lat": 18.45445,
    "lon": 73.854155,
    "forecast": [
-    98.6,
-    102.1,
-    100.3
+    112.9,
+    110.0,
+    112.0
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 90.0,
+   "persistence": 105.5,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -122,16 +122,16 @@
    "lat": 18.57304,
    "lon": 73.927715,
    "forecast": [
-    195.3,
-    189.7,
-    188.9
+    215.1,
+    201.1,
+    205.1
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 204.8,
+   "persistence": 227.4,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -139,16 +139,16 @@
    "lat": 18.536457,
    "lon": 73.805454,
    "forecast": [
-    144.4,
-    145.3,
-    139.7
+    162.9,
+    150.3,
+    158.8
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 144.6,
+   "persistence": 164.2,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -156,77 +156,9 @@
    "lat": 18.59051,
    "lon": 73.77946,
    "forecast": [
-    119.7,
-    124.3,
-    122.1
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 108.5,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Revenue Colony-Shivajinagar",
-   "lat": 18.530085,
-   "lon": 73.849598,
-   "forecast": [
-    185.2,
-    183.8,
-    185.9
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 186.8,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Savitribai Phule Pune University",
-   "lat": 18.547056,
-   "lon": 73.826908,
-   "forecast": [
-    132.2,
-    133.6,
-    129.3
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 128.1,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Savta Mali Nagar",
-   "lat": 18.614767,
-   "lon": 73.799516,
-   "forecast": [
-    170.5,
-    167.6,
-    168.7
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 168.7,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Thergaon",
-   "lat": 18.616318,
-   "lon": 73.765797,
-   "forecast": [
-    131.5,
-    135.3,
-    133.2
+    134.9,
+    129.3,
+    139.9
    ],
    "method": [
     "F3s",
@@ -237,20 +169,88 @@
    "yesterday_source": "live feed (converted, QC)"
   },
   {
-   "name": "Transport Nagar-Nigdi",
-   "lat": 18.664282,
-   "lon": 73.763966,
+   "name": "Revenue Colony-Shivajinagar",
+   "lat": 18.530085,
+   "lon": 73.849598,
    "forecast": [
-    167.5,
-    160.5,
-    160.5
+    228.0,
+    213.1,
+    218.6
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 168.7,
+   "persistence": 239.5,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Savitribai Phule Pune University",
+   "lat": 18.547056,
+   "lon": 73.826908,
+   "forecast": [
+    160.4,
+    147.2,
+    155.6
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 161.2,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Savta Mali Nagar",
+   "lat": 18.614767,
+   "lon": 73.799516,
+   "forecast": [
+    183.9,
+    170.0,
+    183.0
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 185.3,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Thergaon",
+   "lat": 18.616318,
+   "lon": 73.765797,
+   "forecast": [
+    144.5,
+    139.9,
+    150.2
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 140.1,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Transport Nagar-Nigdi",
+   "lat": 18.664282,
+   "lon": 73.763966,
+   "forecast": [
+    199.7,
+    178.6,
+    184.4
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 209.4,
    "yesterday_source": "live feed (converted, QC)"
   }
  ],
