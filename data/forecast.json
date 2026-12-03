@@ -1,12 +1,12 @@
 {
- "issue_date": "2026-12-02",
- "issued_ist": "2026-12-02 07:45",
+ "issue_date": "2026-12-03",
+ "issued_ist": "2026-12-03 07:45",
  "cams": "CAMS 12 UTC run of D-1",
- "weather_run_utc": "2026-12-01 12:00:00",
+ "weather_run_utc": "2026-12-02 12:00:00",
  "lead_dates": [
-  "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ],
  "maps": [
   "maps/map_D.png",
@@ -19,9 +19,9 @@
    "lat": 18.640051,
    "lon": 73.848956,
    "forecast": [
-    94.3,
-    87.3,
-    77.1
+    93.0,
+    74.5,
+    70.2
    ],
    "method": [
     "F3s",
@@ -29,16 +29,16 @@
     "F3s"
    ],
    "persistence": 100.7,
-   "yesterday_source": "live feed (QC: accepted)"
+   "yesterday_source": "network gap: copied from 01 Dec"
   },
   {
    "name": "Bhumkar Nagar",
    "lat": 18.60577,
    "lon": 73.749976,
    "forecast": [
-    87.1,
-    86.2,
-    79.5
+    88.2,
+    73.2,
+    71.4
    ],
    "method": [
     "F3s",
@@ -46,16 +46,16 @@
     "F3s"
    ],
    "persistence": 86.8,
-   "yesterday_source": "live feed (QC: accepted)"
+   "yesterday_source": "network gap: copied from 01 Dec"
   },
   {
    "name": "Dhankawadi",
    "lat": 18.459883,
    "lon": 73.852193,
    "forecast": [
-    87.8,
-    82.4,
-    71.0
+    81.5,
+    69.0,
+    67.1
    ],
    "method": [
     "F3s",
@@ -63,16 +63,16 @@
     "F3s"
    ],
    "persistence": 87.1,
-   "yesterday_source": "live feed (QC: accepted)"
+   "yesterday_source": "network gap: copied from 01 Dec"
   },
   {
    "name": "Gavalinagar",
    "lat": 18.63673,
    "lon": 73.82487,
    "forecast": [
-    66.3,
-    63.5,
-    58.5
+    66.4,
+    54.7,
+    52.9
    ],
    "method": [
     "F3s",
@@ -80,16 +80,16 @@
     "F3s"
    ],
    "persistence": 68.3,
-   "yesterday_source": "live feed (QC: accepted)"
+   "yesterday_source": "network gap: copied from 01 Dec"
   },
   {
    "name": "Hadapsar",
    "lat": 18.501793,
    "lon": 73.927532,
    "forecast": [
-    81.8,
-    76.9,
-    68.8
+    75.9,
+    66.0,
+    60.9
    ],
    "method": [
     "F3s",
@@ -97,16 +97,16 @@
     "F3s"
    ],
    "persistence": 79.2,
-   "yesterday_source": "live feed (QC: accepted)"
+   "yesterday_source": "network gap: copied from 01 Dec"
   },
   {
    "name": "Katraj Dairy",
    "lat": 18.45445,
    "lon": 73.854155,
    "forecast": [
-    47.9,
-    46.4,
-    41.6
+    44.3,
+    40.9,
+    38.3
    ],
    "method": [
     "F3s",
@@ -114,16 +114,16 @@
     "F3s"
    ],
    "persistence": 44.6,
-   "yesterday_source": "live feed (QC: accepted)"
+   "yesterday_source": "network gap: copied from 01 Dec"
   },
   {
    "name": "Mhada Colony",
    "lat": 18.57304,
    "lon": 73.927715,
    "forecast": [
-    97.1,
-    91.6,
-    78.7
+    91.8,
+    76.2,
+    70.9
    ],
    "method": [
     "F3s",
@@ -131,16 +131,16 @@
     "F3s"
    ],
    "persistence": 98.3,
-   "yesterday_source": "live feed (QC: accepted)"
+   "yesterday_source": "network gap: copied from 01 Dec"
   },
   {
    "name": "Panchawati Pashan",
    "lat": 18.536457,
    "lon": 73.805454,
    "forecast": [
-    86.7,
-    79.2,
-    67.6
+    82.9,
+    66.6,
+    63.7
    ],
    "method": [
     "F3s",
@@ -148,16 +148,16 @@
     "F3s"
    ],
    "persistence": 89.7,
-   "yesterday_source": "live feed (QC: accepted)"
+   "yesterday_source": "network gap: copied from 01 Dec"
   },
   {
    "name": "Park Street Wakad",
    "lat": 18.59051,
    "lon": 73.77946,
    "forecast": [
-    54.7,
     54.2,
-    49.7
+    46.2,
+    45.5
    ],
    "method": [
     "F3s",
@@ -165,16 +165,16 @@
     "F3s"
    ],
    "persistence": 50.5,
-   "yesterday_source": "live feed (QC: accepted)"
+   "yesterday_source": "network gap: copied from 01 Dec"
   },
   {
    "name": "Revenue Colony-Shivajinagar",
    "lat": 18.530085,
    "lon": 73.849598,
    "forecast": [
-    95.5,
-    92.2,
-    77.9
+    92.0,
+    77.0,
+    74.1
    ],
    "method": [
     "F3s",
@@ -182,16 +182,16 @@
     "F3s"
    ],
    "persistence": 95.1,
-   "yesterday_source": "live feed (QC: accepted)"
+   "yesterday_source": "network gap: copied from 01 Dec"
   },
   {
    "name": "Savitribai Phule Pune University",
    "lat": 18.547056,
    "lon": 73.826908,
    "forecast": [
-    67.2,
-    61.8,
-    53.6
+    64.7,
+    52.5,
+    50.6
    ],
    "method": [
     "F3s",
@@ -199,16 +199,16 @@
     "F3s"
    ],
    "persistence": 68.6,
-   "yesterday_source": "live feed (QC: accepted)"
+   "yesterday_source": "network gap: copied from 01 Dec"
   },
   {
    "name": "Savta Mali Nagar",
    "lat": 18.614767,
    "lon": 73.799516,
    "forecast": [
-    87.5,
-    84.0,
-    75.4
+    86.6,
+    71.0,
+    69.5
    ],
    "method": [
     "F3s",
@@ -216,16 +216,16 @@
     "F3s"
    ],
    "persistence": 88.8,
-   "yesterday_source": "live feed (QC: accepted)"
+   "yesterday_source": "network gap: copied from 01 Dec"
   },
   {
    "name": "Thergaon",
    "lat": 18.616318,
    "lon": 73.765797,
    "forecast": [
-    73.8,
-    73.6,
-    68.2
+    74.4,
+    63.0,
+    60.7
    ],
    "method": [
     "F3s",
@@ -233,16 +233,16 @@
     "F3s"
    ],
    "persistence": 73.3,
-   "yesterday_source": "live feed (QC: accepted)"
+   "yesterday_source": "network gap: copied from 01 Dec"
   },
   {
    "name": "Transport Nagar-Nigdi",
    "lat": 18.664282,
    "lon": 73.763966,
    "forecast": [
-    78.7,
-    72.8,
-    68.2
+    77.4,
+    61.6,
+    60.3
    ],
    "method": [
     "F3s",
@@ -250,8 +250,10 @@
     "F3s"
    ],
    "persistence": 81.2,
-   "yesterday_source": "live feed (QC: accepted)"
+   "yesterday_source": "network gap: copied from 01 Dec"
   }
  ],
- "flags": []
+ "flags": [
+  "no PM2.5 data for 02 Dec from the network: filled from 01 Dec"
+ ]
 }
