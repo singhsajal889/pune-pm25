@@ -1,12 +1,12 @@
 {
- "issue_date": "2026-12-05",
- "issued_ist": "2026-12-05 07:45",
+ "issue_date": "2026-12-06",
+ "issued_ist": "2026-12-06 07:45",
  "cams": "CAMS 12 UTC run of D-1",
- "weather_run_utc": "2026-12-04 12:00:00",
+ "weather_run_utc": "2026-12-05 12:00:00",
  "lead_dates": [
-  "2026-12-05",
   "2026-12-06",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
  "maps": [
   "maps/map_D.png",
@@ -19,16 +19,16 @@
    "lat": 18.640051,
    "lon": 73.848956,
    "forecast": [
-    77.2,
-    78.3,
-    83.3
+    80.1,
+    87.1,
+    86.3
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 91.0,
+   "persistence": 85.3,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -36,16 +36,16 @@
    "lat": 18.60577,
    "lon": 73.749976,
    "forecast": [
-    79.5,
-    81.1,
-    86.6
+    80.8,
+    87.0,
+    93.5
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 87.4,
+   "persistence": 78.6,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -53,16 +53,16 @@
    "lat": 18.459883,
    "lon": 73.852193,
    "forecast": [
-    68.3,
-    72.1,
-    75.3
+    64.1,
+    69.0,
+    66.4
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 72.1,
+   "persistence": 61.6,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -70,16 +70,16 @@
    "lat": 18.63673,
    "lon": 73.82487,
    "forecast": [
-    65.8,
-    67.1,
-    72.4
+    56.8,
+    65.1,
+    65.4
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 75.6,
+   "persistence": 58.2,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -87,16 +87,16 @@
    "lat": 18.501793,
    "lon": 73.927532,
    "forecast": [
-    79.5,
-    84.5,
-    85.2
+    85.2,
+    92.3,
+    86.5
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 89.7,
+   "persistence": 87.7,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -104,33 +104,33 @@
    "lat": 18.45445,
    "lon": 73.854155,
    "forecast": [
-    22.9,
-    26.9,
-    29.6
+    34.2,
+    36.9,
+    38.3
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 22.8,
-   "yesterday_source": "live feed (QC: kept_check_T4_only)"
+   "persistence": 32.2,
+   "yesterday_source": "live feed (QC: accepted)"
   },
   {
    "name": "Mhada Colony",
    "lat": 18.57304,
    "lon": 73.927715,
    "forecast": [
-    59.6,
-    66.7,
-    70.2
+    51.9,
+    59.5,
+    58.2
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 67.2,
+   "persistence": 50.5,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -138,50 +138,50 @@
    "lat": 18.536457,
    "lon": 73.805454,
    "forecast": [
-    56.9,
-    56.1,
-    59.7
+    42.8,
+    45.8,
+    47.7
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 65.1,
-   "yesterday_source": "live feed (QC: accepted)"
+   "persistence": 43.4,
+   "yesterday_source": "live feed (QC: kept_event_T3_network_confirmed)"
   },
   {
    "name": "Park Street Wakad",
    "lat": 18.59051,
    "lon": 73.77946,
    "forecast": [
-    48.8,
-    53.4,
-    56.6
+    28.4,
+    33.8,
+    38.6
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 52.3,
-   "yesterday_source": "live feed (QC: accepted)"
+   "persistence": 24.6,
+   "yesterday_source": "live feed (QC: kept_event_T3_network_confirmed)"
   },
   {
    "name": "Revenue Colony-Shivajinagar",
    "lat": 18.530085,
    "lon": 73.849598,
    "forecast": [
-    69.8,
-    76.1,
-    79.5
+    54.7,
+    65.6,
+    61.1
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 78.0,
+   "persistence": 54.1,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -189,16 +189,16 @@
    "lat": 18.547056,
    "lon": 73.826908,
    "forecast": [
-    49.4,
-    50.5,
-    52.8
+    36.3,
+    39.2,
+    41.6
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 55.3,
+   "persistence": 35.7,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -206,51 +206,51 @@
    "lat": 18.614767,
    "lon": 73.799516,
    "forecast": [
-    57.5,
-    62.7,
-    66.2
+    41.4,
+    48.4,
+    53.2
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 63.3,
-   "yesterday_source": "live feed (QC: accepted)"
+   "persistence": 39.3,
+   "yesterday_source": "live feed (QC: kept_event_T3_network_confirmed)"
   },
   {
    "name": "Thergaon",
    "lat": 18.616318,
    "lon": 73.765797,
    "forecast": [
-    48.7,
-    52.6,
-    57.0
+    39.7,
+    45.6,
+    51.7
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 51.1,
-   "yesterday_source": "live feed (QC: accepted)"
+   "persistence": 36.9,
+   "yesterday_source": "live feed (QC: kept_event_T3_network_confirmed)"
   },
   {
    "name": "Transport Nagar-Nigdi",
    "lat": 18.664282,
    "lon": 73.763966,
    "forecast": [
-    63.7,
-    64.3,
-    66.2
+    56.0,
+    59.6,
+    65.0
    ],
    "method": [
-    "F3s",
-    "F3s",
-    "F3s"
+    "F3s (D-1 filled from D-2)",
+    "F3s (D-1 filled from D-2)",
+    "F3s (D-1 filled from D-2)"
    ],
-   "persistence": 72.7,
-   "yesterday_source": "live feed (QC: accepted)"
+   "persistence": null,
+   "yesterday_source": "missing"
   }
  ],
  "flags": []
