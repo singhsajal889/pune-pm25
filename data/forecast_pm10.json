@@ -1,13 +1,13 @@
 {
  "pollutant": "PM10",
- "issue_date": "2026-12-06",
- "issued_ist": "2026-12-06 07:46",
+ "issue_date": "2026-12-07",
+ "issued_ist": "2026-12-07 07:46",
  "cams": "",
  "weather_run_utc": "",
  "lead_dates": [
-  "2026-12-06",
   "2026-12-07",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ],
  "maps": [
   "maps/pm10_map_D.png",
@@ -20,77 +20,9 @@
    "lat": 18.640051,
    "lon": 73.848956,
    "forecast": [
-    161.7,
-    170.7,
-    158.5
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 182.3,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Bhumkar Nagar",
-   "lat": 18.60577,
-   "lon": 73.749976,
-   "forecast": [
-    172.6,
-    173.0,
-    171.7
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 191.3,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Dhankawadi",
-   "lat": 18.459883,
-   "lon": 73.852193,
-   "forecast": [
-    156.0,
-    159.5,
-    152.7
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 168.7,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Gavalinagar",
-   "lat": 18.63673,
-   "lon": 73.82487,
-   "forecast": [
-    124.9,
-    139.5,
-    131.8
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 128.1,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Hadapsar",
-   "lat": 18.501793,
-   "lon": 73.927532,
-   "forecast": [
-    166.2,
-    174.0,
-    160.0
+    168.7,
+    152.2,
+    172.9
    ],
    "method": [
     "F3s",
@@ -101,20 +33,88 @@
    "yesterday_source": "live feed (converted, QC)"
   },
   {
-   "name": "Katraj Dairy",
-   "lat": 18.45445,
-   "lon": 73.854155,
+   "name": "Bhumkar Nagar",
+   "lat": 18.60577,
+   "lon": 73.749976,
    "forecast": [
-    94.4,
-    102.7,
-    99.0
+    179.9,
+    161.1,
+    175.9
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 90.0,
+   "persistence": 185.3,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Dhankawadi",
+   "lat": 18.459883,
+   "lon": 73.852193,
+   "forecast": [
+    158.0,
+    155.6,
+    162.5
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 164.2,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Gavalinagar",
+   "lat": 18.63673,
+   "lon": 73.82487,
+   "forecast": [
+    124.8,
+    120.8,
+    138.6
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 119.1,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Hadapsar",
+   "lat": 18.501793,
+   "lon": 73.927532,
+   "forecast": [
+    194.3,
+    180.8,
+    182.6
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 206.4,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Katraj Dairy",
+   "lat": 18.45445,
+   "lon": 73.854155,
+   "forecast": [
+    90.6,
+    95.5,
+    100.0
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 84.0,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -122,16 +122,16 @@
    "lat": 18.57304,
    "lon": 73.927715,
    "forecast": [
-    149.1,
-    161.6,
-    154.4
+    172.7,
+    162.1,
+    179.0
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 150.7,
+   "persistence": 176.3,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -139,16 +139,16 @@
    "lat": 18.536457,
    "lon": 73.805454,
    "forecast": [
-    95.1,
-    101.7,
-    100.9
+    102.1,
+    103.0,
+    105.8
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 97.0,
+   "persistence": 98.0,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -156,16 +156,16 @@
    "lat": 18.59051,
    "lon": 73.77946,
    "forecast": [
-    86.5,
-    98.0,
-    101.7
+    92.1,
+    96.5,
+    106.6
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 81.0,
+   "persistence": 80.0,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -173,16 +173,16 @@
    "lat": 18.530085,
    "lon": 73.849598,
    "forecast": [
-    106.6,
-    124.1,
-    114.6
+    134.7,
+    133.3,
+    141.9
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 104.0,
+   "persistence": 126.6,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -190,16 +190,16 @@
    "lat": 18.547056,
    "lon": 73.826908,
    "forecast": [
-    102.3,
-    111.3,
-    107.2
+    128.6,
+    124.9,
+    132.6
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 102.5,
+   "persistence": 123.6,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -207,43 +207,9 @@
    "lat": 18.614767,
    "lon": 73.799516,
    "forecast": [
-    129.4,
-    144.3,
-    144.4
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 129.6,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Thergaon",
-   "lat": 18.616318,
-   "lon": 73.765797,
-   "forecast": [
-    105.9,
-    116.9,
-    117.6
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 102.5,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Transport Nagar-Nigdi",
-   "lat": 18.664282,
-   "lon": 73.763966,
-   "forecast": [
-    141.9,
-    153.3,
-    153.3
+    145.7,
+    146.5,
+    161.2
    ],
    "method": [
     "F3s (D-1 filled from D-2)",
@@ -252,6 +218,40 @@
    ],
    "persistence": null,
    "yesterday_source": "missing"
+  },
+  {
+   "name": "Thergaon",
+   "lat": 18.616318,
+   "lon": 73.765797,
+   "forecast": [
+    129.3,
+    126.8,
+    139.2
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 120.6,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Transport Nagar-Nigdi",
+   "lat": 18.664282,
+   "lon": 73.763966,
+   "forecast": [
+    158.2,
+    152.5,
+    166.2
+   ],
+   "method": [
+    "persistence (no D-2)",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 158.2,
+   "yesterday_source": "live feed (converted, QC)"
   }
  ],
  "flags": []
