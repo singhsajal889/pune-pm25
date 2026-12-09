@@ -1,13 +1,13 @@
 {
  "pollutant": "PM10",
- "issue_date": "2026-12-08",
- "issued_ist": "2026-12-08 07:46",
+ "issue_date": "2026-12-09",
+ "issued_ist": "2026-12-09 07:46",
  "cams": "",
  "weather_run_utc": "",
  "lead_dates": [
-  "2026-12-08",
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ],
  "maps": [
   "maps/pm10_map_D.png",
@@ -20,16 +20,16 @@
    "lat": 18.640051,
    "lon": 73.848956,
    "forecast": [
-    195.1,
-    207.0,
-    193.2
+    217.5,
+    182.7,
+    175.8
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 227.4,
+   "persistence": 239.5,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -37,16 +37,16 @@
    "lat": 18.60577,
    "lon": 73.749976,
    "forecast": [
-    195.6,
-    203.0,
-    192.0
+    226.6,
+    214.2,
+    198.6
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 221.4,
+   "persistence": 260.0,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -54,43 +54,9 @@
    "lat": 18.459883,
    "lon": 73.852193,
    "forecast": [
-    163.8,
-    177.7,
-    169.4
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 203.3,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Gavalinagar",
-   "lat": 18.63673,
-   "lon": 73.82487,
-   "forecast": [
-    149.2,
-    163.1,
-    162.6
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 161.2,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
-   "name": "Hadapsar",
-   "lat": 18.501793,
-   "lon": 73.927532,
-   "forecast": [
-    206.4,
-    204.2,
-    196.0
+    210.9,
+    188.5,
+    170.0
    ],
    "method": [
     "F3s",
@@ -101,20 +67,54 @@
    "yesterday_source": "live feed (converted, QC)"
   },
   {
-   "name": "Katraj Dairy",
-   "lat": 18.45445,
-   "lon": 73.854155,
+   "name": "Gavalinagar",
+   "lat": 18.63673,
+   "lon": 73.82487,
    "forecast": [
-    98.1,
-    114.8,
-    113.1
+    190.9,
+    173.4,
+    159.0
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 105.5,
+   "persistence": 207.9,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Hadapsar",
+   "lat": 18.501793,
+   "lon": 73.927532,
+   "forecast": [
+    238.6,
+    209.6,
+    193.9
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 259.0,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Katraj Dairy",
+   "lat": 18.45445,
+   "lon": 73.854155,
+   "forecast": [
+    147.3,
+    138.4,
+    124.7
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 149.2,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -122,16 +122,16 @@
    "lat": 18.57304,
    "lon": 73.927715,
    "forecast": [
-    181.8,
-    190.1,
-    181.0
+    232.7,
+    202.6,
+    197.5
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 201.8,
+   "persistence": 252.0,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -139,9 +139,26 @@
    "lat": 18.536457,
    "lon": 73.805454,
    "forecast": [
-    115.6,
-    121.0,
-    117.9
+    145.7,
+    141.3,
+    134.6
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 156.7,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Park Street Wakad",
+   "lat": 18.59051,
+   "lon": 73.77946,
+   "forecast": [
+    120.7,
+    126.3,
+    116.4
    ],
    "method": [
     "F3s",
@@ -152,37 +169,20 @@
    "yesterday_source": "live feed (converted, QC)"
   },
   {
-   "name": "Park Street Wakad",
-   "lat": 18.59051,
-   "lon": 73.77946,
-   "forecast": [
-    95.1,
-    109.8,
-    111.0
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 90.0,
-   "yesterday_source": "live feed (converted, QC)"
-  },
-  {
    "name": "Revenue Colony-Shivajinagar",
    "lat": 18.530085,
    "lon": 73.849598,
    "forecast": [
-    139.9,
-    149.6,
-    146.9
+    182.0,
+    166.7,
+    161.0
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 143.1,
+   "persistence": 197.3,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -190,16 +190,16 @@
    "lat": 18.547056,
    "lon": 73.826908,
    "forecast": [
-    139.3,
-    146.4,
-    143.2
+    163.9,
+    151.9,
+    146.2
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 147.7,
+   "persistence": 176.3,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -207,16 +207,16 @@
    "lat": 18.614767,
    "lon": 73.799516,
    "forecast": [
-    215.4,
-    209.8,
-    196.5
+    212.3,
+    198.5,
+    185.2
    ],
    "method": [
-    "persistence (no D-2)",
+    "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 215.4,
+   "persistence": 238.0,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -224,16 +224,16 @@
    "lat": 18.616318,
    "lon": 73.765797,
    "forecast": [
-    125.5,
-    139.3,
-    140.2
+    138.6,
+    145.1,
+    133.9
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 126.6,
+   "persistence": 144.6,
    "yesterday_source": "live feed (converted, QC)"
   },
   {
@@ -241,16 +241,16 @@
    "lat": 18.664282,
    "lon": 73.763966,
    "forecast": [
-    150.8,
-    162.3,
-    167.4
+    166.8,
+    157.6,
+    150.6
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 161.2,
+   "persistence": 182.3,
    "yesterday_source": "live feed (converted, QC)"
   }
  ],

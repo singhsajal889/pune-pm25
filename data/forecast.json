@@ -1,12 +1,12 @@
 {
- "issue_date": "2026-12-08",
- "issued_ist": "2026-12-08 07:45",
+ "issue_date": "2026-12-09",
+ "issued_ist": "2026-12-09 07:45",
  "cams": "CAMS 12 UTC run of D-1",
- "weather_run_utc": "2026-12-07 12:00:00",
+ "weather_run_utc": "2026-12-08 12:00:00",
  "lead_dates": [
-  "2026-12-08",
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ],
  "maps": [
   "maps/map_D.png",
@@ -19,9 +19,111 @@
    "lat": 18.640051,
    "lon": 73.848956,
    "forecast": [
-    92.9,
-    102.2,
-    100.4
+    109.3,
+    93.2,
+    91.0
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 113.3,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Bhumkar Nagar",
+   "lat": 18.60577,
+   "lon": 73.749976,
+   "forecast": [
+    149.8,
+    137.7,
+    135.1
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 156.2,
+   "yesterday_source": "live feed (QC: kept_event_T3_network_confirmed)"
+  },
+  {
+   "name": "Dhankawadi",
+   "lat": 18.459883,
+   "lon": 73.852193,
+   "forecast": [
+    91.2,
+    84.3,
+    76.3
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 90.0,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Gavalinagar",
+   "lat": 18.63673,
+   "lon": 73.82487,
+   "forecast": [
+    101.4,
+    91.4,
+    88.3
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 104.8,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Hadapsar",
+   "lat": 18.501793,
+   "lon": 73.927532,
+   "forecast": [
+    112.9,
+    101.1,
+    91.9
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 116.8,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Katraj Dairy",
+   "lat": 18.45445,
+   "lon": 73.854155,
+   "forecast": [
+    71.8,
+    66.9,
+    59.8
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 70.7,
+   "yesterday_source": "live feed (QC: accepted)"
+  },
+  {
+   "name": "Mhada Colony",
+   "lat": 18.57304,
+   "lon": 73.927715,
+   "forecast": [
+    99.2,
+    89.1,
+    88.8
    ],
    "method": [
     "F3s",
@@ -32,122 +134,20 @@
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
-   "name": "Bhumkar Nagar",
-   "lat": 18.60577,
-   "lon": 73.749976,
-   "forecast": [
-    93.3,
-    101.0,
-    102.1
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 96.0,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Dhankawadi",
-   "lat": 18.459883,
-   "lon": 73.852193,
-   "forecast": [
-    65.8,
-    74.2,
-    72.8
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 71.5,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Gavalinagar",
-   "lat": 18.63673,
-   "lon": 73.82487,
-   "forecast": [
-    73.8,
-    82.1,
-    82.8
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 74.8,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Hadapsar",
-   "lat": 18.501793,
-   "lon": 73.927532,
-   "forecast": [
-    99.0,
-    102.8,
-    101.6
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 106.5,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Katraj Dairy",
-   "lat": 18.45445,
-   "lon": 73.854155,
-   "forecast": [
-    48.7,
-    56.6,
-    56.3
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 52.3,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
-   "name": "Mhada Colony",
-   "lat": 18.57304,
-   "lon": 73.927715,
-   "forecast": [
-    73.3,
-    80.2,
-    80.2
-   ],
-   "method": [
-    "F3s",
-    "F3s",
-    "F3s"
-   ],
-   "persistence": 74.2,
-   "yesterday_source": "live feed (QC: accepted)"
-  },
-  {
    "name": "Panchawati Pashan",
    "lat": 18.536457,
    "lon": 73.805454,
    "forecast": [
-    63.5,
-    65.2,
-    65.5
+    77.2,
+    74.5,
+    72.9
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 66.0,
+   "persistence": 82.4,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -155,16 +155,16 @@
    "lat": 18.59051,
    "lon": 73.77946,
    "forecast": [
-    29.5,
-    35.7,
-    39.7
+    62.6,
+    64.5,
+    61.6
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 25.2,
+   "persistence": 61.6,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -172,16 +172,16 @@
    "lat": 18.530085,
    "lon": 73.849598,
    "forecast": [
-    77.0,
-    82.7,
-    82.0
+    94.4,
+    89.3,
+    86.5
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 78.6,
+   "persistence": 98.0,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -189,16 +189,16 @@
    "lat": 18.547056,
    "lon": 73.826908,
    "forecast": [
-    52.2,
-    55.5,
-    56.5
+    69.1,
+    66.1,
+    64.6
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 52.3,
+   "persistence": 71.3,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -206,16 +206,16 @@
    "lat": 18.614767,
    "lon": 73.799516,
    "forecast": [
-    83.6,
-    93.3,
-    91.3
+    105.1,
+    99.3,
+    96.3
    ],
    "method": [
-    "persistence (no D-2)",
+    "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 83.6,
+   "persistence": 108.0,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -223,16 +223,16 @@
    "lat": 18.616318,
    "lon": 73.765797,
    "forecast": [
-    70.3,
-    78.6,
-    80.9
+    70.8,
+    70.2,
+    67.7
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 69.2,
+   "persistence": 70.7,
    "yesterday_source": "live feed (QC: accepted)"
   },
   {
@@ -240,16 +240,16 @@
    "lat": 18.664282,
    "lon": 73.763966,
    "forecast": [
-    66.5,
-    71.7,
-    73.9
+    78.4,
+    74.4,
+    71.6
    ],
    "method": [
     "F3s",
     "F3s",
     "F3s"
    ],
-   "persistence": 67.7,
+   "persistence": 81.5,
    "yesterday_source": "live feed (QC: accepted)"
   }
  ],
