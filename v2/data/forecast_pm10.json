@@ -1,0 +1,258 @@
+{
+ "pollutant": "PM10",
+ "issue_date": "2026-12-11",
+ "issued_ist": "2026-12-11 07:46",
+ "cams": "",
+ "weather_run_utc": "",
+ "lead_dates": [
+  "2026-12-11",
+  "2026-12-12",
+  "2026-12-13"
+ ],
+ "maps": [
+  "maps/pm10_map_D.png",
+  "maps/pm10_map_D1.png",
+  "maps/pm10_map_D2.png"
+ ],
+ "stations": [
+  {
+   "name": "Bhosari",
+   "lat": 18.640051,
+   "lon": 73.848956,
+   "forecast": [
+    181.9,
+    159.7,
+    157.2
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 225.9,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Bhumkar Nagar",
+   "lat": 18.60577,
+   "lon": 73.749976,
+   "forecast": [
+    223.9,
+    193.8,
+    197.5
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 278.0,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Dhankawadi",
+   "lat": 18.459883,
+   "lon": 73.852193,
+   "forecast": [
+    213.3,
+    165.4,
+    167.2
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 257.0,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Gavalinagar",
+   "lat": 18.63673,
+   "lon": 73.82487,
+   "forecast": [
+    149.6,
+    135.4,
+    133.4
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 180.8,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Hadapsar",
+   "lat": 18.501793,
+   "lon": 73.927532,
+   "forecast": [
+    203.2,
+    162.8,
+    157.8
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 239.5,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Katraj Dairy",
+   "lat": 18.45445,
+   "lon": 73.854155,
+   "forecast": [
+    141.4,
+    114.2,
+    116.4
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 156.7,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Mhada Colony",
+   "lat": 18.57304,
+   "lon": 73.927715,
+   "forecast": [
+    209.4,
+    197.0,
+    187.5
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 257.0,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Panchawati Pashan",
+   "lat": 18.536457,
+   "lon": 73.805454,
+   "forecast": [
+    128.0,
+    113.7,
+    112.7
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 144.6,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Park Street Wakad",
+   "lat": 18.59051,
+   "lon": 73.77946,
+   "forecast": [
+    105.4,
+    101.7,
+    103.0
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 111.5,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Revenue Colony-Shivajinagar",
+   "lat": 18.530085,
+   "lon": 73.849598,
+   "forecast": [
+    165.4,
+    137.5,
+    135.4
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 195.8,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Savitribai Phule Pune University",
+   "lat": 18.547056,
+   "lon": 73.826908,
+   "forecast": [
+    143.6,
+    124.6,
+    125.8
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 165.7,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Savta Mali Nagar",
+   "lat": 18.614767,
+   "lon": 73.799516,
+   "forecast": [
+    179.1,
+    163.1,
+    161.0
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 218.4,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Thergaon",
+   "lat": 18.616318,
+   "lon": 73.765797,
+   "forecast": [
+    124.6,
+    117.3,
+    121.3
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 138.6,
+   "yesterday_source": "live feed (converted, QC)"
+  },
+  {
+   "name": "Transport Nagar-Nigdi",
+   "lat": 18.664282,
+   "lon": 73.763966,
+   "forecast": [
+    150.9,
+    134.0,
+    140.4
+   ],
+   "method": [
+    "F3s",
+    "F3s",
+    "F3s"
+   ],
+   "persistence": 180.8,
+   "yesterday_source": "live feed (converted, QC)"
+  }
+ ],
+ "flags": []
+}

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Know Your Air · Pune PM2.5 and PM10 forecast</title>
+<meta name="claude:search" content="A public air-quality forecast website for Pune and Pimpri-Chinchwad from the IITM Pune CII CABL project. Visitors see today's PM2.5 or PM10 level at 14 monitoring stations on a map, a three-day outlook in CPCB colour classes, station charts, a forecast-versus-measured trend chart and model performance tables. Clean light design with a map, coloured class badges and plain-English summaries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm public-service briefing, plain words, numbers only where they help
+   IDEA: a morning air bulletin pinned beside a city map
+   PICTURE: the station map coloured by today's forecast class
+   COLOUR and TYPE: ice ground, deep ink, CPCB class colours carry all data; Space Grotesk titles, Inter text
+   LAYOUT: first screen = today's verdict + 3-day outlook (left) and map (right); detail below, folded where asked */
+:root{color-scheme:light dark;--bg:light-dark(#eef6f9,#071c26);--card:light-dark(#ffffff,#0d2a37);--ink:light-dark(#06222e,#e3f1f6);--mute:light-dark(#4d6672,#9bb6c2);--line:light-dark(#d3e4ea,#1d4152);--acc:light-dark(#0b6b8a,#6cc6e6);
+--c1:#00a650;--c2:#8cc63f;--c3:#f2d000;--c4:#ff8c00;--c5:#e8231b;--c6:#a50f15;--na:light-dark(#c7d3d8,#3b5562)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(24px,3vw,32px)}h3{font-size:19px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.band{padding:clamp(28px,4vw,56px) 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2vw,24px)}
+.mute{color:var(--mute)}.small{font-size:13px}
+button,select{font:inherit;color:inherit}
+.seg{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{border:0;background:none;padding:8px 16px;min-height:40px;border-radius:999px;cursor:pointer;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+select{min-height:44px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:16px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.badge{display:inline-block;padding:2px 10px;border-radius:999px;font-weight:600;font-size:13px;white-space:nowrap}
+.info{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;border:1px solid var(--mute);font-size:11px;color:var(--mute);cursor:help;vertical-align:2px}
+details.fold{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-top:16px}
+details.fold>summary{cursor:pointer;padding:18px 22px;font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.fold>summary::after{content:"+";font-size:24px;line-height:1}details.fold[open]>summary::after{content:"−"}
+details.fold>.body{padding:0 22px 22px}
+table{border-collapse:collapse;width:100%}th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}
+th{font-size:13px;color:var(--mute);font-weight:600}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+.fig{position:relative}.fig svg{display:block;width:100%;height:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+header{border-bottom:1px solid var(--line);background:var(--card)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:12px}
+.brand b{font-family:"Space Grotesk",sans-serif;font-size:18px;display:block}.brand span{font-size:13px;color:var(--mute)}
+</style>
+<header><div class="wrap top">
+  <div class="brand"><b data-t="site_name">IITM Pune · CII CABL Project</b><span data-t="tagline">Know Your Air. Plan Your Day.</span></div>
+  <div class="seg" role="group" aria-label="Pollutant">
+    <button id="pPM25" aria-pressed="true">PM2.5</button><button id="pPM10" aria-pressed="false">PM10</button>
+  </div>
+</div></header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px;align-items:stretch}
+.verdict{display:flex;flex-direction:column;gap:16px}
+.today{border-radius:16px;padding:22px;color:#111}
+.today .lbl{font-size:14px;font-weight:600;opacity:.8}
+.today .cls{font-family:"Space Grotesk",sans-serif;font-size:clamp(36px,5vw,52px);font-weight:700;line-height:1.05}
+.today .val{font-size:15px;margin-top:4px}
+.summary{font-size:17px}
+.outlook{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.day{border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--card)}
+.day .d{font-size:13px;color:var(--mute)}.day .v{font-family:"Space Grotesk",sans-serif;font-size:26px;font-weight:600}
+.day .bar{height:6px;border-radius:3px;margin:6px 0}
+.mapbox{display:flex;flex-direction:column;gap:8px}
+#map{border-radius:16px;border:1px solid var(--line);background:#fff;overflow:hidden}
+.legend{display:flex;flex-wrap:wrap;gap:6px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="wrap hero">
+  <div class="verdict">
+    <div class="today" id="todayBox"><div class="lbl" id="todayLbl">Today in Pune</div><div class="cls" id="todayCls">Loading…</div><div class="val" id="todayVal"></div></div>
+    <p class="summary" id="summary"></p>
+    <div><h3 style="margin-bottom:8px" data-t="next3">The next 3 days</h3><div class="outlook" id="outlook"></div></div>
+    <p class="small mute" id="health"></p>
+  </div>
+  <div class="mapbox">
+    <figure id="map" style="margin:0"><img id="stMapImg" alt="" style="width:100%;height:100%;object-fit:contain;display:block;border-radius:16px"></figure>
+    <div><b id="mapCaption">Forecast for today</b> <span class="small mute" data-t="update_note">Values update every day at 08:00 IST.</span></div>
+  </div>
+</div></section>
+
+<style>
+.st{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:20px}
+.now{font-family:"Space Grotesk",sans-serif;font-size:48px;font-weight:700;line-height:1}
+.fc3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.fc3 div{border:1px solid var(--line);border-radius:10px;padding:8px;text-align:center}
+.fc3 b{font-family:"Space Grotesk",sans-serif;font-size:24px;display:block}
+#stChart{height:300px}
+.key{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+.key i{display:inline-block;width:14px;height:12px;margin-right:6px;vertical-align:-1px;border-radius:2px}
+@media(max-width:860px){.st{grid-template-columns:1fr}}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2 style="margin-bottom:14px" data-t="station_h">Your location</h2>
+  <div class="card st">
+    <div>
+      <select id="stSel" aria-label="Monitoring station"></select>
+      <div style="margin-top:16px"><span class="now" id="stNow">–</span> <span class="mute">µg/m³</span> <span id="stNowBadge"></span></div>
+      <div class="small mute" id="stNowLbl"></div>
+      <div class="fc3" id="stFc"></div>
+      <p id="stText" style="margin-bottom:0"></p>
+    </div>
+    <div>
+      <h3 data-t="st_chart_h">Measured daily mean and forecast</h3>
+      <div class="fig" id="stChart"></div>
+      <div class="key"><span><i style="background:var(--c3)"></i><span data-t="key_obs">Measured (daily mean)</span></span><span><i style="background:repeating-linear-gradient(45deg,var(--c3) 0 3px,transparent 3px 6px);border:1.5px solid var(--c3)"></i><span data-t="key_fc">Forecast</span></span><span data-t="key_col">Colour = CPCB class</span></div>
+    </div>
+  </div>
+</div></section>
+
+<style>.tbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.tog{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:44px}.tog input{width:20px;height:20px}</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="tbar"><h2 data-t="all_h">All monitoring stations</h2>
+    <label class="tog"><input type="checkbox" id="showY"> <span data-t="show_y">Show yesterday's measured values</span></label></div>
+  <div class="card scroll"><table id="tbl"></table></div>
+  <p class="small mute" id="tblNote"></p>
+</div></section>
+
+<style>#tsChart{height:360px}.tsc{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2 style="margin-bottom:6px" data-t="ts_h">How the forecast compares with measurements</h2>
+  <p class="mute" style="margin-top:0" data-t="ts_intro">Choose a pollutant to open the chart: measured daily means against the forecasts made one, two and three days before.</p>
+  <div class="tsc"><div class="seg" role="group" aria-label="Trend chart"><button id="tsPM25" aria-pressed="false">Show PM2.5 trend</button><button id="tsPM10" aria-pressed="false">Show PM10 trend</button></div>
+    <select id="tsSt" aria-label="Station for trend chart" hidden></select></div>
+  <div class="card" id="tsCard" hidden><div class="fig" id="tsChart"></div><div class="key" id="tsKey"></div><p class="small mute" id="tsNote" style="margin-bottom:0"></p></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <details class="fold" id="perf"><summary data-t="perf_h">How well does the forecast work? Analysis results</summary><div class="body" id="perfBody"></div></details>
+  <details class="fold" id="maps1"><summary data-t="maps_h">1 km forecast maps</summary><div class="body">
+    <p class="mute" data-t="maps_note">These maps are being improved. Between stations they are less accurate than the station forecasts (typical error about 13 µg/m³ against about 7 µg/m³ at stations for PM2.5).</p>
+    <div id="mapImgs" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px"></div></div></details>
+</div></section>
+
+<style>.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}@media(max-width:760px){.two{grid-template-columns:1fr}}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0}dt{color:var(--mute)}dd{margin:0}</style>
+<section class="band" style="padding-top:0"><div class="wrap two">
+  <div class="card"><h3 data-t="what_h">What are PM2.5 and PM10?</h3>
+    <p data-t="what_pm25"><b>PM2.5</b> is dust and smoke made of particles smaller than 2.5 micrometres, about 30 times thinner than a human hair. They come mostly from vehicles, burning of waste and fuel, and industry, and they reach deep into the lungs and blood.</p>
+    <p data-t="what_pm10"><b>PM10</b> includes slightly larger particles up to 10 micrometres, such as road and construction dust. They irritate the nose, throat and airways.</p>
+    <p class="small mute" style="margin-bottom:0" data-t="what_units">Both are measured as a 24-hour average in micrograms per cubic metre (µg/m³). Colours follow the CPCB classes for each pollutant.</p></div>
+  <div class="card"><h3 data-t="data_h">Where does our data come from?</h3><dl id="dataDl"></dl>
+    <p class="small mute" style="margin-bottom:0" id="limits"></p></div>
+</div></section>
+
+<footer class="band" style="border-top:1px solid var(--line)"><div class="wrap small mute" data-t="footer">Research product of the CII CABL project at the Indian Institute of Tropical Meteorology (IITM), Pune. Not an official CPCB air-quality forecast. Live values are provisional.</div></footer>
+
+<script src="app.js"></script>
+</body>
+</html>
